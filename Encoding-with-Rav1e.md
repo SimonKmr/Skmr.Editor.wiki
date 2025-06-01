@@ -7,7 +7,7 @@ Flush signals the encoder, that no more data is coming.
 
 ReceiveFrame returns the state of the encoder. If the encoder was able to produce an encoded frame, it returns it as a byte arrays in the parameters.
 
-## Samples
+## Sample
 ```csharp
 public void EncodingWithRav1e()
 {
