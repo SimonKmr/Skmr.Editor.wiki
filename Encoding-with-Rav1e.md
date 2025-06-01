@@ -1,3 +1,12 @@
+## Functions
+The Constructor takes the width, height and Framerate. They are used to create a context for the encoder.
+
+SendFrame expects a Frame in the yCbCr or RGB format, which is given to the encoder.
+
+Flush signals the encoder, that no more data is coming.
+
+ReceiveFrame returns the state of the encoder. If the encoder was able to produce an encoded frame, it returns it as a byte arrays in the parameters.
+
 ## Samples
 ```csharp
 public void EncodingWithRav1e()
