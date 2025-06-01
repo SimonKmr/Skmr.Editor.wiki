@@ -1,0 +1,1 @@
+MotionGraphics uses SKIA to draw frames. These Frames are part of a sequence and contain different Elements, which can be influenced by their attributes. The changes of their attributes can be set by keyframes.
